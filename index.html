@@ -19,6 +19,8 @@ body{background:#efd1b5;font-family:"Comic Relief","Comic Sans MS",cursive;color
 #lado li.novo{background:#ffcb69;border-radius:6px}
 #jogo img[hidden]{display:none}
 .pc #lado{display:block}
+.pc{background:#8f4a3d}
+.pc #area{height:calc(100% - 48px);margin:24px 0;border:3px solid #762f25;border-radius:20px}
 .pc .nota .rank{display:none}
 #jogo img{position:absolute;display:block;pointer-events:none}
 .tela{position:absolute;inset:0;pointer-events:none}
@@ -166,10 +168,10 @@ function tique(){
 }
 // encaixa o jogo na tela, cortando as partes vazias de cima e de baixo
 function ajusta(){
-  const W=innerWidth,H=innerHeight,pc=W>=800&&W>H;
+  const W=innerWidth,pc=W>=800&&W>innerHeight,H=innerHeight-(pc?54:0);
   document.body.classList.toggle('pc',pc);
   const area=$('area'),larg=pc?Math.min(H*1190/2150,W-420):W;
-  area.style.width=larg+'px';
+  area.style.width=larg+(pc?6:0)+'px';
   const s=Math.min(larg/1190,H/2150),alt=2576*s;
   const y=alt>H?-Math.min(alt-H,200*s):(H-alt)/2;
   Object.assign($('jogo').style,{width:1190*s+'px',left:(larg-1190*s)/2+'px',top:y+'px'});
