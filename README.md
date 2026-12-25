@@ -18,7 +18,7 @@ Jogo de combinação: monte o boba tea igual ao do pedido antes que o tempo acab
 
 ## Como rodar
 
-Abra o `index.html` no navegador ou abra o link
+Abra o `index.html` no navegador ou abra o link https://emellymarvila.github.io/Boba-tea/
 
 ## Tecnologias
 
