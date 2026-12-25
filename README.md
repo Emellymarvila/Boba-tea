@@ -22,4 +22,4 @@ Abra o `index.html` no navegador ou abra o link https://emellymarvila.github.io/
 
 ## Tecnologias
 
-HTML, CSS e JavaScript, com a fonte Comic Relief (Google Fonts).
+HTML, CSS e JavaScript.
