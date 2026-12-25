@@ -18,7 +18,7 @@ Jogo de combinação: monte o boba tea igual ao do pedido antes que o tempo acab
 
 ## Como rodar
 
-Abra o `index.html` no navegador ou publique com o GitHub Pages: **Settings → Pages → Deploy from a branch → main / (root)**.
+Abra o `index.html` no navegador ou abra o link
 
 ## Tecnologias
 
